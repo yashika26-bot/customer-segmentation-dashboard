@@ -58,6 +58,7 @@ Customer-Segmentation/
 ├── Mall_Customers.csv
 ├── README.md
 
+
 📈 Dashboard Sections
 	•	Overview
 	•	Dataset Preview
@@ -82,6 +83,7 @@ Customer-Segmentation/
 	•	Deploy on Streamlit Cloud
 	•	Advanced analytics dashboard
 	•	More clustering algorithms
+
 
 👩‍💻 Author
 
